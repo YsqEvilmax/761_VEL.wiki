@@ -1,14 +1,40 @@
 ### Software Increment
 
+1. A customised .Net MVC 5 framework for this project.
 
+2. New DB design for the new system, ensure no conflict in the DB integration and future transfer of current PHP system.   
+
+3. Mobile friendly homepage, full meet the requirement of Google.
+
+4. Success story list by student categories.
+
+5.  
 
 ***
 ### Completed user stories
 
+1. As CEO, I would like to re-design our website(first page) to make it mobile friendly.
+   So that we can meet ranking requirement, because Google adopted mobile-friendliness as a ranking signal.
+
+2. As a visitor (anonymous user)
+I would like to read some success stories of previous students.
+So that I can follow the same approach.
+
+3. As a visitor (anonymous)
+I would like to read the detail of  some success story.
+So that I can order the same courses.
+
+4. As CEO
+I would like out team profile and FAQ to be well noticed. So that we can provide more detail information about our company. 
+
+5. As course advisor
+I would like to maintain success stories with Add, Update and Delete.
+So that we can keep the success stories be latest. 
 
 
 ***
 ### Tests
+
 
 
 
