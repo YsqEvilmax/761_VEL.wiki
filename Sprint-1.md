@@ -1,14 +1,16 @@
 ### Software Increment
 
-1. A customised .Net MVC 5 framework for this project.
+1. A customised `.Net MVC 5 framework` for this project.
 
-2. New DB design for the new system, ensure no conflict in the DB integration and future transfer of current PHP system.   
+2. `New DB design` for the new system, ensure no conflict in the DB integration and future transfer of current PHP system.   
 
-3. Mobile friendly homepage, full meet the requirement of Google.
+3. Mobile friendly `homepage`, full meet the requirement of Google.
 
-4. Success story list by student categories.
+4. `Success story list` by student categories.
 
-5.  
+5. `Success story detail page` with recommended training & testing courses, can be redirect to login page at the last moment.
+
+6. Success story admin functions: `List page`, `Add page`, `Edit page` and `Delete Page`.
 
 ***
 ### Completed user stories
