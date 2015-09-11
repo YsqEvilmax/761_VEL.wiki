@@ -40,5 +40,12 @@ So that we can keep the success stories be latest.
 
 
 
+***
+### Planing (PV, AC & EV)
+
+1. Initialised the plan with 129 hours / 37 tasks.
+2. Re-estimated the plan to 156 hours / 37 tasks, after the meeting with client on 24 Aug. 2015.
+3. Added missing tasks to the plan, up to 165 hours / 42 tasks after the daily scrum meeting on 11 Sep. 2015.
+
 
 ***
