@@ -1,6 +1,6 @@
 Welcome to the 761_VEL wiki!
 
-*** Our Team :+1:
+### Our Team :+1:
 ```sh
 No UPI		Name (official)		GitHub Username		SeeNowDo Username
 1  CYAN988	Chen Yang		yazang (chen yang)	ClayY
