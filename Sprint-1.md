@@ -36,8 +36,8 @@ So that we can keep the success stories be latest.
 
 ***
 ### Tests
-
-
+1. Unit testing for Web Page are implemented.
+2. NUnit testing are implemented for all Controller Classes/methods.
 
 
 ***
