@@ -51,3 +51,10 @@ So that we can keep the success stories be latest.
 ***
 ### Meeting notes
 https://github.com/huajinxie/761_VEL/tree/master/PCB/03%20Communication%20%26%20Report/3.2%20Meeting%20minutes
+
+
+***
+### Prototype report
+https://github.com/huajinxie/761_VEL/tree/master/PCB/08%20report
+
+The final report will be uploaded by the UPI JLU986
