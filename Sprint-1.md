@@ -33,6 +33,10 @@ I would like out team profile and FAQ to be well noticed. So that we can provide
 I would like to maintain success stories with Add, Update and Delete.
 So that we can keep the success stories be latest. 
 
+6. As a USER, 
+I would like to login to my category (Admin or Students) in the system. 	
+So I can maintain or learn on the website.
+
 
 ***
 ### Tests
