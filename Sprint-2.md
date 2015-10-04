@@ -43,6 +43,10 @@ https://www.seenowdo.com/application/board.xhtml#itId=96228;prId=56052;itName=Sp
 Here is the link for all of the meeting memos:
 https://github.com/huajinxie/761_VEL/tree/master/PCB/03%20Communication%20%26%20Report/3.2%20Meeting%20minutes
 
+***
+### Readme
+Here is the link for Readme file:
+https://github.com/huajinxie/761_VEL/blob/master/Workspace/GetSkills/GetSkills/Readme.html
 
 ***
 ### Final report
