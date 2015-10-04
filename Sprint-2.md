@@ -1,16 +1,16 @@
 ### Software Increment
 
-1. Refine homepage according to the feedbacks we get from customers.
+1. Refine homepage according to the `feedbacks` we get from customers.
 
-2. Refine success story pages, add social share link button for each success story.  
+2. Refine `success story` pages, add `social share link` button for each success story.  
 
-3. Create dynamic team profile page for admin, which have a linkedin link for each team member.
+3. Create dynamic `team profile` page for admin, which have a `linkedin link` for each team member.
 
-4. Add test automation page. 
+4. Add `test automation` page. 
 
-5. Implement "contact us" function, which can record visitors' requests and send email to admin. 
+5. Implement `contact us` function, which can record visitors' requests and send email to admins. 
 
-6. Research google searching strategies to make the website stand out.
+6. Research `google searching` strategies to make the website stand out.
 
 ***
 ### Completed user stories
