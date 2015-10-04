@@ -1,41 +1,25 @@
 ### Software Increment
 
-1. A customised `.Net MVC 5 framework` for this project.
+1. Refine homepage according to the feedbacks we get from customers.
 
-2. `New DB design` for the new system, ensure no conflict in the DB integration and future transfer of current PHP system.   
+2. Refine success story pages, add social share link button for each success story.  
 
-3. Mobile friendly `homepage`, full meet the requirement of Google.
+3. Add test automation page. 
 
-4. `Success story list` by student categories.
+4. Implement "contact us" function, which can record visitors' requests and send email to admin. 
 
-5. `Success story detail page` with recommended training & testing courses, can be redirect to login page at the last moment.
-
-6. Success story admin functions: `List page`, `Add page`, `Edit page` and `Delete Page`.
+5. Create dynamic team profile page for admin, which have a linkedin link for each team member.
 
 ***
 ### Completed user stories
 
-1. As CEO, I would like to re-design our website(first page) to make it mobile friendly.
-   So that we can meet ranking requirement, because Google adopted mobile-friendliness as a ranking signal.
+1. As the CEO,
+I want my customs can share their story page through social networks such as facebook, twitter, Google+ and Linkedin,
+So that they can promote our company.
 
-2. As a visitor (anonymous user)
-I would like to read some success stories of previous students.
-So that I can follow the same approach.
-
-3. As a visitor (anonymous)
-I would like to read the detail of  some success story.
-So that I can order the same courses.
-
-4. As CEO
-I would like out team profile and FAQ to be well noticed. So that we can provide more detail information about our company. 
-
-5. As course advisor
-I would like to maintain success stories with Add, Update and Delete.
-So that we can keep the success stories be latest. 
-
-6. As a USER, 
-I would like to login to my category (Admin or Students) in the system. 	
-So I can maintain or learn on the website.
+2. As the CEO,
+I want to put my team member's linkedin link on team profile page,
+So that people can gain more confidence about our profession and experience.
 
 
 ***
