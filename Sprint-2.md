@@ -49,6 +49,7 @@ So I can maintain or learn on the website.
 1. Initialised the plan with 129 hours / 37 tasks.
 2. Re-estimated the plan to 156 hours / 37 tasks, after the meeting with client on 24 Aug. 2015.
 3. Added missing tasks to the plan, up to 165 hours / 42 tasks after the daily scrum meeting on 11 Sep. 2015.
+
 Here is the link for project management tool:
 https://www.seenowdo.com/application/board.xhtml#itId=96228;prId=56052;itName=Sprint%2002;view=%2FBigVisible%2FTaskBoard;prName=OEE(Android)
 
