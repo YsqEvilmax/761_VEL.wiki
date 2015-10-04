@@ -4,28 +4,40 @@
 
 2. Refine success story pages, add social share link button for each success story.  
 
-3. Add test automation page. 
+3. Create dynamic team profile page for admin, which have a linkedin link for each team member.
 
-4. Implement "contact us" function, which can record visitors' requests and send email to admin. 
+4. Add test automation page. 
 
-5. Create dynamic team profile page for admin, which have a linkedin link for each team member.
+5. Implement "contact us" function, which can record visitors' requests and send email to admin. 
+
+6. Research google searching strategies to make the website stand out.
 
 ***
 ### Completed user stories
 
-1. As the CEO,
+1. As a CEO, 
+I want the mian page could be brief but interesting,
+so that visitors can be attracted.
+
+2. As the CEO,
 I want my customs can share their story page through social networks such as facebook, twitter, Google+ and Linkedin,
 So that they can promote our company.
 
-2. As the CEO,
+3. As the CEO,
 I want to put my team member's linkedin link on team profile page,
 So that people can gain more confidence about our profession and experience.
 
-3. As a visitor,
+4. As a Visitor,
+I want a individual page to demonstrate the functionnalities of the automation testing tool,
+so that I can decide whether to study or not.
+
+5. As a visitor,
 I want to levae messages on the website,
 so that I can get contact with the company.
 
-
+6. As a CEO,
+I want to know how to make my website stand out from google searching results,
+so that I can change the keywords with some strategies.
 
 
 ***
