@@ -33,12 +33,9 @@ so that I can get contact with the company.
 1. Unit testing for Web Page are implemented.
 2. NUnit testing are implemented for all Controller Classes/methods.
 
-
 ***
-### Planing (PV, AC & EV)
-1. Initialised the plan with 129 hours / 37 tasks.
-2. Re-estimated the plan to 156 hours / 37 tasks, after the meeting with client on 24 Aug. 2015.
-3. Added missing tasks to the plan, up to 165 hours / 42 tasks after the daily scrum meeting on 11 Sep. 2015.
+### Plan (PV, AC & EV)
+1. Initialised the plan with 101.5 hours / 27 tasks.
 
 Here is the link for project management tool:
 https://www.seenowdo.com/application/board.xhtml#itId=96228;prId=56052;itName=Sprint%2002;view=%2FBigVisible%2FTaskBoard;prName=OEE(Android)
