@@ -60,11 +60,6 @@ So I can maintain or learn on the website.
 https://github.com/huajinxie/761_VEL/tree/master/PCB/03%20Communication%20%26%20Report/3.2%20Meeting%20minutes
 
 
-***
-### Prototype report
-https://github.com/huajinxie/761_VEL/tree/master/PCB/08%20report
-
-The final report will be uploaded by the UPI JLU986
 
 
 ***
@@ -75,3 +70,10 @@ https://github.com/huajinxie/761_VEL/blob/master/Workspace/GetSkills/GetSkills/R
 ***
 ### Task assignment
 https://github.com/huajinxie/761_VEL/blob/master/PCB/02%20Plans%20%26%20Actuals/2.2_WBS%20%26%20Sprint%20plan/SeeNowDo_Task_assignment_20150913.xlsx
+
+
+***
+### Prototype report
+https://github.com/huajinxie/761_VEL/tree/master/PCB/08%20report
+
+The final report will be uploaded by the UPI JLU986
