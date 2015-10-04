@@ -42,6 +42,9 @@ So I can maintain or learn on the website.
 ### Tests
 1. Unit testing for Web Page are implemented.
 2. NUnit testing are implemented for all Controller Classes/methods.
+3. The URL of "Acceptance Test.pdf":
+   https://github.com/huajinxie/761_VEL/blob/master/PCB/08%20report/Acceptance%20tests.pdf
+
 
 
 ***
@@ -62,3 +65,13 @@ https://github.com/huajinxie/761_VEL/tree/master/PCB/03%20Communication%20%26%20
 https://github.com/huajinxie/761_VEL/tree/master/PCB/08%20report
 
 The final report will be uploaded by the UPI JLU986
+
+
+***
+### Readme
+https://github.com/huajinxie/761_VEL/blob/master/Workspace/GetSkills/GetSkills/Readme.html
+
+
+***
+### Task assignment
+https://github.com/huajinxie/761_VEL/blob/master/PCB/02%20Plans%20%26%20Actuals/2.2_WBS%20%26%20Sprint%20plan/SeeNowDo_Task_assignment_20150913.xlsx
