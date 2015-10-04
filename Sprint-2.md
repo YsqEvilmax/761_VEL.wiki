@@ -21,6 +21,12 @@ So that they can promote our company.
 I want to put my team member's linkedin link on team profile page,
 So that people can gain more confidence about our profession and experience.
 
+3. As a visitor,
+I want to levae messages on the website,
+so that I can get contact with the company.
+
+
+
 
 ***
 ### Tests
