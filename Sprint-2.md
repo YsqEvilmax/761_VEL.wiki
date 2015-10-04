@@ -47,7 +47,7 @@ so that I can change the keywords with some strategies.
 
 ***
 ### Plan (PV, AC & EV)
-1. Initialised the plan with 101.5 hours / 27 tasks.
+Initialised the plan with 101.5 hours / 27 tasks.
 
 Here is the link for project management tool:
 https://www.seenowdo.com/application/board.xhtml#itId=96228;prId=56052;itName=Sprint%2002;view=%2FBigVisible%2FTaskBoard;prName=OEE(Android)
