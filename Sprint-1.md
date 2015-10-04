@@ -69,8 +69,7 @@ https://github.com/huajinxie/761_VEL/blob/master/Workspace/GetSkills/GetSkills/R
 
 ***
 ### Task assignment
-https://github.com/huajinxie/761_VEL/blob/master/PCB/02%20Plans%20%26%20Actuals/2.2_WBS%20%26%20Sprint%20plan/SeeNowDo_Task_assignment_20150913.xlsx
-
+https://github.com/huajinxie/761_VEL/blob/master/PCB/02%20Plans%20%26%20Actuals/2.2_WBS%20%26%20Sprint%20plan/Task%20break-down_sprint(1).xlsx
 
 ***
 ### Prototype report
