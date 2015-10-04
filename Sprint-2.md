@@ -61,7 +61,7 @@ https://github.com/huajinxie/761_VEL/tree/master/PCB/03%20Communication%20%26%20
 ***
 ### Readme
 Here is the link for Readme file:
-https://github.com/huajinxie/761_VEL/edit/master/README.md
+https://github.com/huajinxie/761_VEL/blob/master/README.md
 
 ***
 ### Final report
