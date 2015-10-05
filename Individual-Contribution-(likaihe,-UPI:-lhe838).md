@@ -4,7 +4,7 @@ In the whole project, I Cooperate with other team members to apply agile practic
 
 ### 2.Sprint_1
 
-In this sprint, I designed a successful story list static webpage and work with Clay in FAQ page and Team Profile page. It is my first time to design a webpage and I already prepare some new knowledge (such as how to make a dynamic page) for the next sprint.
+In this sprint, I designed a successful story list static webpage and work with Clay in FAQ page and Team Profile page,and wrote some documents for the report.  It is my first time to design a webpage and I already prepare some new knowledge (such as how to make a dynamic page) for the next sprint.
 
 ### 3.Sprint_2
 
