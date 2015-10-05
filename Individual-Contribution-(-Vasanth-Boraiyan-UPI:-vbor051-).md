@@ -1,4 +1,4 @@
-Sprint 1 : 
+**Sprint 1 (Prototype): **
 
 * Highly involved in Project Discussion with client.
 * Helped our team to understand the Customer requirements.
@@ -13,7 +13,7 @@ Sprint 1 :
 * Performed Unit testing for Add page of Success Story - Administration module.
 
 
-Sprint 2:
+**Sprint 2 (Final):**
 
 * Learnt new tools like Github - version control tool, See Now Do Scrum management tool and contributed my task in   the tools.
 * Was the last but one scrum master, and made ensure that our team members complete their task on time.
