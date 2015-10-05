@@ -5,3 +5,7 @@ I participated in customer interview, and wrote the user story for "Success Stor
 **Design Workshop**
 
 I was the Scrum master of Design workshop week.
+
+**Sprint 1 (Prototype)**
+
+**Sprint 2 (Final)**
