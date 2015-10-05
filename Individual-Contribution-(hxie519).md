@@ -10,5 +10,12 @@ Cooperate with other team members to apply agile practices in our project; acted
 * Assist team to initialise the first sprint plan 
 
 ####3. Sprint_1
-
+* Response for development of the list page of success story admin function. (task #51)
+* Response for development of the edit page of success story admin function. (task #52)
+* Response for development of the delete page of success story admin function. (task #58)
+* Pair programming with V on the add page of success story admin function. (task #53)
+* Initialise the task list of sprint 1 and assist the discuss and estimation in the meeting. (task #03)
+* Act as scrum master in the first half of sprint 1
+* Initialise the scrum board of sprint 1
+ 
 ####4. Sprint_2
