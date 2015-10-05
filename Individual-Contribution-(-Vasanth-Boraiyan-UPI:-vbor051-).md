@@ -1,4 +1,5 @@
-**Sprint 1 (Prototype): **
+
+ **Sprint 1 (Prototype):**
 
 * Highly involved in Project Discussion with client.
 * Helped our team to understand the Customer requirements.
