@@ -1,0 +1,21 @@
+Sprint 1 :
+
+* Highly involved in Project Discussion with client.
+* Helped our team to understand the Customer requirements.
+* Designed general format for Minutes of Meeting document.
+* Contributed to Sprint Backlog.
+* Contributed to prepare some part of Dummy Data.
+* Was the first scrum master, and set a path to our team to march towards Success.
+* Highly involved in Database Design.
+* Developed model home page for Getskills website, using HTML, CSS.
+* Developed models for Success Stories in remote Azure server.
+* Pair programming with Kaii on the add page of success story - Administration Module(V 90%, Kaii 10%).  
+* Performed Unit testing for Add page of Success Story - Administration module.
+
+
+Sprint 2:
+
+* Learnt new tools like Github - version control tool, See Now Do Scrum management tool and contributed my task in   the tools.
+* Was the last but one scrum master, and made ensure that our team members complete their task on time.
+* Developed Contact Us page.
+* Learnt new technologies Dot Net MVC, MySQL and contributed my part for Successful completion of the project .
