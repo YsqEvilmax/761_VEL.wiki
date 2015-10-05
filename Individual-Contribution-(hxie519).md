@@ -19,3 +19,9 @@ Cooperate with other team members to apply agile practices in our project; acted
 * Initialise the scrum board of sprint 1
  
 ####4. Sprint_2
+* Test the social media sharing links (task 24)
+* Test the success story list page (task 25)
+* Test the linkedin link add-in on team profile page (task 33)
+* Test the new team profile admin function and new list page. (task 34)
+* Initialise the scrum board of sprint 2
+* Support Lulu for programming.
