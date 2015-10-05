@@ -2,19 +2,19 @@
 Cooperate with other team members to apply agile practices in our project; acted as a scrum mater in the first half of sprint one; contributed my main efforts on estimation, system architecture, DB design, layout design, programming, testing and project management; Meanwhile, I still need more effort on the coordination among team members and helping others with technical issues.
 
 ####2. Design Phase
-* Analysis request No. 4
-* Research and initialise scrum tool SeeNowDo
-* Initialise the risk management
-* Design the UI of administrator functions
-* Initialise and refine the product backlog for client
-* Assist team to initialise the first sprint plan 
+* Analysis request No.4 (task A1-03)
+* Research and initialise scrum tool SeeNowDo (task A2-01)
+* Initialise the risk management (task A2-03)
+* Design the UI of administrator functions (task B2-02)
+* Initialise and refine the product backlog for client (task B1-10)
+* Assist team to initialise the first sprint plan (task B3-03)
 
 ####3. Sprint_1
-* Response for development of the list page of success story admin function. (task #51)
-* Response for development of the edit page of success story admin function. (task #52)
-* Response for development of the delete page of success story admin function. (task #58)
-* Pair programming with V on the add page of success story admin function. (task #53)
-* Initialise the task list of sprint 1 and assist the discuss and estimation in the meeting. (task #03)
+* Response for development of the list page of success story admin function. (task 51)
+* Response for development of the edit page of success story admin function. (task 52)
+* Response for development of the delete page of success story admin function. (task 58)
+* Pair programming with V on the add page of success story admin function. (task 53)
+* Initialise the task list of sprint 1 and assist the discuss and estimation in the meeting. (task 03)
 * Act as scrum master in the first half of sprint 1
 * Initialise the scrum board of sprint 1
  
