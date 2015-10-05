@@ -68,6 +68,11 @@ https://github.com/huajinxie/761_VEL/blob/master/README.md
 
 
 ***
+### Coding Standard
+https://github.com/huajinxie/761_VEL/blob/master/PCB/04%20Dev_Lib/4.3_Build/C%23%20coding%20standard_(VEL).docx
+
+
+***
 ### Task assignment
 https://github.com/huajinxie/761_VEL/blob/master/PCB/02%20Plans%20%26%20Actuals/2.2_WBS%20%26%20Sprint%20plan/Task%20break-down_sprint(1).xlsx
 
