@@ -1,4 +1,4 @@
-Sprint 1 :
+Sprint 1 :+1: 
 
 * Highly involved in Project Discussion with client.
 * Helped our team to understand the Customer requirements.
