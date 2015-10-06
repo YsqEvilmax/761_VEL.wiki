@@ -23,3 +23,12 @@ Overall, after I completed this process of development by agile development, I h
 In my opinion, the basic knowledge about agile which we learned from the lecture is quite useful and we obey the main principle of agile. However, in real project, there are some different between practice and book. For example, in the book the product owner should make priority of the backlog, but in our case sometimes, the owner cannot give a clear requirement. To solve this problem, we host some meetings. Through these meetings we first figure out what the user want and then make the priority by ourselves. Finally, the owner check our priority and did some changes.
 Before this project I thought that the programming may take lots of time, but in the real project almost half of the time was occupied by meeting and documentation. Especially the efficiency of the first few meetings is very low. Fortunately, after we are familiar with the process of meeting and have more information about our project everything become smoothly.
 It is wonderful that I can work with such a great team in my first project.
+
+## Miranda
+
+My experience of working with our customer is kind of different with what I learnt from lecture. In theory, the sprint backlog should not be changed during the sprint. However, in the second sprint, the customer asked us to make some changes. And the real customer may not be so cooperative in the whole process. And the team is supposed to solve most problems themselves.
+Overall, the experience of working with real industry customers is really interesting and impressive for me. I learnt a lot which will be very helpful for my future work. The real experience is often different from academic theory, while everyone should be prepared for that.
+
+## V
+
+Backlog grooming is an essential process that should not be avoided, which we followed in our team. As per the Agile documentation work life balance will be Good if we follow Agile methodology, however in reality it is not so, I have to spend more time on work. In the earlier stage I thought pair programming will not be used by me, however in reality I implemented pair programming along with Kaii. I followed Plan-Do-Act methodology in our project, which is very much effective in completing the work successfully.
