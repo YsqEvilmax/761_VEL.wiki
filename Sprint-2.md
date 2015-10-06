@@ -74,3 +74,5 @@ https://github.com/huajinxie/761_VEL/blob/Final/README.md
 
 ***
 ### Final report
+Here is the link for final report:
+https://github.com/huajinxie/761_VEL/blob/Final/PCB/09%20Final/Final_Report.pdf
