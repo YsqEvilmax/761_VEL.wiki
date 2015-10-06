@@ -32,3 +32,7 @@ Overall, the experience of working with real industry customers is really intere
 ## V
 
 Backlog grooming is an essential process that should not be avoided, which we followed in our team. As per the Agile documentation work life balance will be Good if we follow Agile methodology, however in reality it is not so, I have to spend more time on work. In the earlier stage I thought pair programming will not be used by me, however in reality I implemented pair programming along with Kaii. I followed Plan-Do-Act methodology in our project, which is very much effective in completing the work successfully.
+
+## Kaii
+
+Cooperate with other team members to apply agile practices in our project; acted as a scrum mater in the first half of sprint one; contributed my main efforts on estimation, system architecture, DB design, layout design, programming, testing and project management; Meanwhile, I still need more effort on the coordination among team members and helping others with technical issues.
