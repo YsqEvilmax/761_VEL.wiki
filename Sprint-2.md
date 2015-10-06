@@ -12,7 +12,8 @@
 
 6. Research `google searching` strategies to make the website stand out.
 
-***
+Research Reprot: https://github.com/huajinxie/761_VEL/blob/master/PCB/09%20Final/UserStory6-ResearchReport.pdf
+
 ### Completed user stories
 
 1. As a CEO, 
