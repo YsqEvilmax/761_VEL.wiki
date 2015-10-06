@@ -1,4 +1,5 @@
 **Summary**
+
 Cooperate with other team members to apply agile practices in our project; acted as a scrum mater twice through the whole project; contributed my main efforts on coding, system architecture, DB design, demo implementation, testing and project management; Meanwhile, I still need more effort on the coordination among team members and helping others with technical issues.
 
 **Initialisation & Design Phase**
