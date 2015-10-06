@@ -45,6 +45,8 @@ so that I can change the keywords with some strategies.
 1. Unit testing for Web Page are implemented.
 2. NUnit testing are implemented for all Controller Classes/methods.
 
+Here is the link for test result of sprint 2
+
 ***
 ### Plan (PV, AC & EV)
 Initialised the plan with 101.5 hours / 27 tasks.
