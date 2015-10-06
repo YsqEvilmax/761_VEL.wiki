@@ -1,11 +1,11 @@
 
 **Sprint 1 (Prototype)**
 
-In the first sprint, my task is to design test cases for the website's login function. So I've put more efforts on writing test cases and unit tests by using NUnit in this sprint. I have also gained some experience of mobile-friendly website development. By following agile development processes, I've learned a lot form our group members and gained a lot of useful experiences and knowledge.
+In the first sprint, my task is to design test cases for the website's main function (login, Homepage, SuccessStory list pages). So I've put more efforts on writing test cases and unit tests by using NUnit in this sprint. I have also gained some experience of mobile-friendly website development. I also undertake the documentation work of the prototype report. By following agile development processes, I've learned a lot form our group members and gained a lot of useful experiences and knowledge.
 
 **Sprint 2 (Final)**
 
-In the second sprint, my task is to develop website counter which can record visitor statistics. I've tried many ways in implement the task and finally achieved at an acceptable solution. During the second sprint, I've got more familiar with the agile development processes and adapted with the pace of Scrum.
+In the second sprint, my task is to develop website counter which can record visitor statistics. I've tried many ways in implement the task and finally achieved at an acceptable solution. By the require of our customer, I also did some research about how to utilize keywords to increase the ranking of their website. During the second sprint, I've got more familiar with the agile development processes and adapted with the pace of Scrum.
 
 **Summary**
 
