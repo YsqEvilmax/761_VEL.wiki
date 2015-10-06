@@ -41,6 +41,11 @@ so that I can change the keywords with some strategies.
 
 
 ***
+### Coding Standard
+https://github.com/huajinxie/761_VEL/blob/master/PCB/04%20Dev_Lib/4.3_Build/C%23%20coding%20standard_(VEL).docx
+
+
+***
 ### Tests
 1. Unit testing for Web Page are implemented.
 2. NUnit testing are implemented for all Controller Classes/methods.
