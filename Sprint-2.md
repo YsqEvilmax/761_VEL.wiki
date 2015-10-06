@@ -45,7 +45,8 @@ so that I can change the keywords with some strategies.
 1. Unit testing for Web Page are implemented.
 2. NUnit testing are implemented for all Controller Classes/methods.
 
-Here is the link for test result of sprint 2
+Here is the link for test result of sprint 2:
+https://github.com/huajinxie/761_VEL/blob/master/PCB/04%20Dev_Lib/4.4_Unit%20Test/Test%20Result%20of%20sprint%202.docx
 
 ***
 ### Plan (PV, AC & EV)
