@@ -51,7 +51,7 @@ https://github.com/huajinxie/761_VEL/blob/master/PCB/04%20Dev_Lib/4.3_Build/C%23
 2. NUnit testing are implemented for all Controller Classes/methods.
 
 Here is the link for test result of sprint 2:
-https://github.com/huajinxie/761_VEL/blob/master/PCB/04%20Dev_Lib/4.4_Unit%20Test/Test%20Result%20of%20sprint%202.docx
+https://github.com/huajinxie/761_VEL/blob/Final/PCB/04%20Dev_Lib/4.4_Unit%20Test/Test%20Result%20of%20sprint%202.docx
 
 ***
 ### Plan (PV, AC & EV)
@@ -64,12 +64,12 @@ https://www.seenowdo.com/application/board.xhtml#itId=96228;prId=56052;itName=Sp
 ***
 ### Meeting notes
 Here is the link for all of the meeting memos:
-https://github.com/huajinxie/761_VEL/tree/master/PCB/03%20Communication%20%26%20Report/3.2%20Meeting%20minutes
+https://github.com/huajinxie/761_VEL/tree/Final/PCB/03%20Communication%20%26%20Report/3.2%20Meeting%20minutes
 
 ***
 ### Readme
 Here is the link for Readme file:
-https://github.com/huajinxie/761_VEL/blob/master/README.md
+https://github.com/huajinxie/761_VEL/blob/Final/README.md
 
 ***
 ### Final report
