@@ -14,9 +14,17 @@
 * Performed Unit testing for Add page of Success Story - Administration module.
 
 
+
 **Sprint 2 (Final):**
 
 * Learnt new tools like Github - version control tool, See Now Do Scrum management tool and contributed my task in   the tools.
 * Was the last but one scrum master, and made ensure that our team members complete their task on time.
 * Developed Contact Us page.
 * Learnt new technologies Dot Net MVC, MySQL and contributed my part for Successful completion of the project .
+* Created Logo for our team.
+* Coined name of our team as Vengai-Laho
+* Acronym of our team is done by me. VEL (VE
+***
+ngai L
+***
+aho)
