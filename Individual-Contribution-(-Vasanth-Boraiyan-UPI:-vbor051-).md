@@ -23,8 +23,4 @@
 * Learnt new technologies Dot Net MVC, MySQL and contributed my part for Successful completion of the project .
 * Created Logo for our team.
 * Coined name of our team as Vengai-Laho
-* Acronym of our team is done by me. VEL (VE
-***
-ngai L
-***
-aho)
+* Acronym of our team is done by me. VEL (VEngai Laho)
