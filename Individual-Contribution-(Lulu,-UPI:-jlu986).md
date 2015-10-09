@@ -1,3 +1,7 @@
+** Summary**
+In this course i experienced the fantastic process of agile development. I have attend and acted all roles.From first stage of design phase ,i have design the success stories page (including detail page). After the two sprint,I toke part in the progress of development. I am first time to develop mobile friendly website and MVC.
+Therefore,I spend lots of time for learning technique with the help form my team members.Finally, in last sprint,i can master the technology of MVC.
+
 **Sprint 1 (Prototype)**
 For the first sprint, I built some models and designed several dynamic pages including about.chtml, contact.chtml and create.chtml. Besides, I completed test cases for AccountController and SuccessStoryController with Miranda. Finally, I wrote the prototype document with Irene and Miranda. Overall, I learned a lot in the process and tried to make contribution as much as possible.
 
